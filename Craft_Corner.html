@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft Corner - Handmade Products</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Craft Corner</h2>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#pricing">Prices</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-buttons">
+        <span>Cart: <span id="cart-count">0</span></span>
+        <button id="theme-button" type="button">Dark mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p id="greeting">Welcome!</p>
+        <h1>Beautiful things, made by hand.</h1>
+        <p>We make simple and useful handmade products with love and care.</p>
+        <a class="button" href="#products">View Products</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=80" alt="Handmade craft items arranged on a table">
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Our Store</h2>
+      <p>Craft Corner is a small imaginary store that brings together handmade products such as pottery, bags, jewellery and home decorations. Every item is selected for its simple design and handmade touch.</p>
+      <h3>Why choose us?</h3>
+      <ul>
+        <li>Handmade products</li>
+        <li>Simple and useful designs</li>
+        <li>Affordable prices</li>
+        <li>Custom gift options</li>
+      </ul>
+      <h3>How to order</h3>
+      <ol>
+        <li>Select a product.</li>
+        <li>Send us an enquiry.</li>
+        <li>Confirm your order details.</li>
+      </ol>
+    </section>
+
+    <section id="products" class="section">
+      <h2>Our Products</h2>
+      <p>Choose from our handmade collection.</p>
+      <div id="product-list" class="product-grid"></div>
+      <p id="cart-message" aria-live="polite"></p>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Custom Order Prices</h2>
+      <table>
+        <caption>Sample prices for custom orders</caption>
+        <thead><tr><th>Type</th><th>Description</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Small item</td><td>Name or colour change</td><td>₹150</td></tr>
+          <tr><td>Medium item</td><td>Custom size or design</td><td>₹450</td></tr>
+          <tr><td>Gift set</td><td>Two or more products</td><td>₹799</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="find-us" class="section">
+      <h2>Find Us</h2>
+      <p>Our store is an online craft store. We welcome enquiries from across India.</p>
+      <iframe title="Map of India" src="https://www.google.com/maps?q=India&output=embed" loading="lazy"></iframe>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <p>Send us a message if you are interested in any product.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <small id="name-error"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <small id="email-error"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+        <small id="message-error"></small>
+
+        <button class="button" type="submit">Submit</button>
+        <p id="form-result" aria-live="polite"></p>
+      </form>
+      <p>Email: <a href="mailto:craftcorner@example.com">craftcorner@example.com</a></p>
+      <p>Follow us: <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> | <a class="external-link" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Craft Corner - Handmade with care.</p>
+    <p>Copyright &copy; <span id="year"></span> Craft Corner</p>
+    <a href="#top">Back to Top</a>
+  </footer>
+  <button id="back-to-top" type="button">↑</button>
+</body>
+</html>
